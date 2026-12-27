@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3665-twisted-mirror-path-count](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3665-twisted-mirror-path-count) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
