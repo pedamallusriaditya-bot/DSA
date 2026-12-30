@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
 | [0136-single-number](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0136-single-number) |
+| [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
+| [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
@@ -101,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
