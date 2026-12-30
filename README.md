@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
 | [0136-single-number](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0136-single-number) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3665-twisted-mirror-path-count](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3665-twisted-mirror-path-count) |
 ## Binary Search
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sliding Window
 |  |
@@ -93,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0136-single-number) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
