@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0009-palindrome-number) |
 | [0096-unique-binary-search-trees](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0096-unique-binary-search-trees) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Array
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0002-add-two-numbers) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## String
 |  |
 | ------- |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0136-single-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Counting
 |  |
 | ------- |
@@ -111,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1791-find-center-of-star-graph) |
+## Simulation
+|  |
+| ------- |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
