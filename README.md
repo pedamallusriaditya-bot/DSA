@@ -107,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
