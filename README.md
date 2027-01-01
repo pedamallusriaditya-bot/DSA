@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
 | [0136-single-number](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0136-single-number) |
+| [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0015-3sum) |
+| [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting Sort
 |  |
@@ -123,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
