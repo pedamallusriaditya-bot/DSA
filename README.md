@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sliding Window
