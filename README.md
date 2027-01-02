@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0274-h-index) |
 | [1202-smallest-string-with-swaps](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1480-running-sum-of-1d-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3665-twisted-mirror-path-count](https://github.com/pedamallusriaditya-bot/DSA/tree/master/3665-twisted-mirror-path-count) |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/pedamallusriaditya-bot/DSA/tree/master/0229-majority-element-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/pedamallusriaditya-bot/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
